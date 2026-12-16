@@ -1,0 +1,135 @@
+*{
+    box-sizing: border-box;
+}
+
+.wrapper{
+    max-inline-size: 1000px;
+    margin-inline: auto;
+}
+
+header{
+    text-align: right;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ana-navigasyon ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ana-navigasyon a{
+    color:cornsilk;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+}
+
+.ana-navigasyon a:hover,.ana-navigasyon a:focus-visible{
+    color: rgb(255, 201, 135);
+}
+
+footer{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.kirmizikutu{
+    padding: 1.75rem;
+    background-color: #83031d;
+}
+body{
+    background-color: cornsilk;
+    line-height: 1.25;
+    text-align: center;
+    padding-inline: 50px;
+}
+
+h3{
+    color:crimson;
+    font-size: 1.25rem;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left:10px;
+}
+
+h2{
+    color:crimson;
+    font-size: 1.25rem;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left:10px;
+}
+
+.hornet{
+    max-inline-size: 100%;
+    width:70%;
+}
+
+.iletisimformu{
+    height: 100vh;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.form{
+    display:flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+.form-sol-baslık h2{
+  font-size: 40px;
+  margin-bottom: 5px;
+}
+
+.form-sol-baslık hr{
+    border:none;
+    width:120px;
+    height: 5px;
+    background-color: #83031d;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.form-input{
+    width: 200px;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500;
+    color:#83031d;
+    border-radius: 50px;
+}
+
+.form textarea{
+    height: 140px;
+    padding-top: 15px;
+    border-radius: 20px;
+}
+
+.form-input:hover, .form-input:focus-visible{
+   border:2px solid #83031d; 
+}
+
+.form-input::placeholder{
+    color: #83031d;
+}
+
+.form button{
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 16px;
+    color: crimson;
+    gap: 10px;
+    border: none;
+    border-radius: 50px;
+    background: #ffdfa5;
+    cursor: pointer;
+}

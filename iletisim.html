@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html>
+    
+    <head>
+        <title>İletişim Formu</title>
+        <link href="cssdosyası/iletisimstyle.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="wrapper">
+            <header class="kirmizikutu">
+                <img src="images/horneticon_favikon.png" alt="Hornet karakterinin oyunda diyalog kısımlarında kullanılan beyaz bir silüeti.">
+                <nav class="ana-navigasyon">
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="media.html">Galeri</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <main>
+                <h3>Soru sormak veya benimle iletişime geçmek için aşağıdaki formu doldurabilirsiniz.</h3>
+                <div class="iletisimformu">
+                    <form action="https://api.web3forms.com/submit" method="POST" class="form">
+                      <div class="form-sol-baslık">
+                        <h2>İletişim Formu</h2>
+                        <hr>
+                      </div>
+                      <input type="hidden" name="access_key" value="aba176a2-fb7d-4694-ac17-1f95719c9221">
+                      <input type="text" name="name" placeholder="İsminiz" class="form-input" required>
+                      <input type="email" name="email" placeholder="Emailiniz" class="form-input" required>
+                      <textarea name="message" placeholder="Mesajınız" class="form-input" required></textarea>
+                      <button type="submit">Gönder</button>
+                      </form>
+                
+                    <div class="form-sag">
+
+                        <img class="hornet" src="images/hollow-knight-silksong-sinners-road-bench.webp" alt="Hollow Knight Silksong'tan alınmış bir ekran görüntüsü.">
+
+                    </div>
+                </div>
+            </main>
+
+            <footer class="kirmizikutu">
+                <nav class="ana-navigasyon">
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="media.html">Galeri</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </nav>
+                <img src="images/horneticon_favikon.png" alt="Hornet karakterinin oyunda diyalog kısımlarında kullanılan beyaz bir silüeti.">
+            </footer>
+        </div>
+    </body>
+
+</html>

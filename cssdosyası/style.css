@@ -1,0 +1,122 @@
+*{
+    box-sizing: border-box;
+}
+
+.wrapper{
+    max-inline-size: 1000px;
+    margin-inline: auto;
+}
+
+.ilkkutuayrimi{
+    display: grid;
+    gap:20px;
+    grid-template-columns: 1fr 3fr;
+}
+
+.ikincikutuayrimi{
+    display: grid;
+    gap:20px;
+    grid-template-columns: 2fr 1fr;
+}
+
+.kirmizikutu{
+    padding: 1.5rem;
+    background-color: #83031d;
+}
+
+body {
+    background-color:cornsilk;
+    line-height: 1.25;
+    text-align: center;
+    padding-inline: 50px;
+}
+
+header{
+    text-align: right;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ana-navigasyon ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ana-navigasyon a{
+    color:cornsilk;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+}
+
+.ana-navigasyon a:hover,.ana-navigasyon a:focus-visible{
+    color: rgb(255, 201, 135);
+}
+
+footer{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+h1{
+    color:crimson;
+    font-size: 2.25rem;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left:10px;
+}
+
+h2{
+    color:crimson;
+    text-align: left;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px 50px 20px 5px;
+    padding-inline-start: 5px;
+    border-inline-start: crimson 5px solid;
+}
+
+h3{
+    color:crimson;
+    text-align: left;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px 50px 20px 5px;
+}
+
+p{
+    color:#42010e;
+    text-align: left;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 200;
+    line-height: 1.5;
+}
+em{
+    color: #a00222;
+}
+
+.ufak-yazi{
+    text-align: center;
+    font-size: 12px;
+}
+
+.parantez{
+   color:#ad7b85;
+   font-size: 12px;
+
+}
+
+img{
+    max-inline-size: 100%;
+}
+.poster{
+    width: 60%;
+}
+.teamcherry{
+    margin-bottom: 5px;
+}
+.blogsayfasi{
+    width: 90%;
+}
+
+
